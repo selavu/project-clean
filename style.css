@@ -1,0 +1,25 @@
+
+body{margin:0;background:#0b0b0d;color:#fff;font-family:-apple-system,BlinkMacSystemFont,sans-serif}
+.app{max-width:900px;margin:30px auto;padding:24px}
+.top,.stats,#tasks>label{background:#1a1a1f;border:1px solid #2c2c31;border-radius:18px;padding:16px;margin:12px 0}
+.bar{height:10px;background:#333;border-radius:999px;overflow:hidden}
+#fill{height:100%;width:0;background:#52ff67}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+label{display:flex;justify-content:space-between;align-items:center}
+button{width:100%;padding:16px;border:none;border-radius:16px;background:#57ff55;font-weight:700}
+
+
+.reset-btn{
+width:100%;
+margin-top:10px;
+padding:16px;
+border:none;
+border-radius:16px;
+background:#ff4d4d;
+color:#fff;
+font-weight:700;
+cursor:pointer;
+}
+.reset-btn:hover{background:#e53935;}
+
+#resetAll{margin-top:10px;background:#7a1f1f;}#resetAll:hover{background:#5f1717;}
